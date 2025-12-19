@@ -1,0 +1,49 @@
+#############################################
+#   ColumnDataClassifier – CLINC150 config  #
+#############################################
+
+# -------------------------------
+#  Columns in the training file
+# -------------------------------
+goldColumn=0
+textColumn=1
+
+# NO GOLD LABEL in runtime input lines
+goldColumnIsOptional=true
+
+# -------------------------------
+#  Text normalization
+# -------------------------------
+useLowercase=true
+keepAllWhitespace=false
+tokenize=false
+tokenizerFactory=edu.stanford.nlp.process.WhitespaceTokenizer
+tokenizerOptions=
+
+# remove punctuation and garbage
+noAlpha=false
+
+# -------------------------------
+#  Features
+# -------------------------------
+useNGrams=true
+minFeatureFreq=1
+maxNGramLeng=3
+
+# VERY IMPORTANT → improves CLINC150 accuracy a lot
+useDisjunctiveFeatures=true
+
+# Include class feature
+useClassFeature=true
+
+# -------------------------------
+#  Training / Serialization
+# -------------------------------
+trainFile=src/main/resources/model/data.txt
+serializeTo=src/main/resources/model/intent_model.ser.gz
+
+# -------------------------------
+#  Debug & Logging
+# -------------------------------
+printClassifier=HighWeight
+printTo=log.txt

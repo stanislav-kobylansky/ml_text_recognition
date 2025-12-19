@@ -1,0 +1,16 @@
+# --- Data format ---
+readerAndWriter=edu.stanford.nlp.classify.ColumnDataClassifier
+useClassFeature=true
+printClassifier=HighWeight
+printTo=log.txt
+trainFromSVMLight=true
+testFromSVMLight=true
+
+# --- Training and output files ---
+trainFile=src/main/resources/model/data.svm
+serializeTo=src/main/resources/model/intent_model.ser.gz
+
+# --- Features ---
+useNGrams=true
+minFeatureFreq=1
+maxNGramLeng=1
